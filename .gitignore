@@ -1,0 +1,42 @@
+node_modules/
+__pycache__/
+.DS_Store
+*.local.json
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Relay state and private task data
+Muse-AGY-Relay/
+Muse-Codex-Relay/
+workers/
+inbox/
+outbox/
+tasks/
+archive/
+learning/
+redirects/
+health.json
+PAUSE_RESTARTS
+*.sqlite*
+*.db
+*.log
+
+# Private Bridge 3 installations
+bridge-v3/bridge.json
+bridge-v3/Muse-*/
+bridge-v3/pilot-*.json
+
+# Muse Direct bindings, unpacked extensions and local checks
+managers.json
+profiles.json
+bridge.json
+Muse-0[1-4]/
+before-replies-*/
+reply-test-*/
+test-123-*/
+.ruff_cache/

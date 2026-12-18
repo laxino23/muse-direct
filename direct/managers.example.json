@@ -1,0 +1,50 @@
+[
+  {
+    "lane": "01",
+    "name": "大壮",
+    "owner": "codex",
+    "url": "https://muse.ai/thread/REPLACE-codex-01"
+  },
+  {
+    "lane": "01",
+    "name": "大壮",
+    "owner": "agy",
+    "url": "https://muse.ai/thread/REPLACE-agy-01"
+  },
+  {
+    "lane": "02",
+    "name": "张三丰",
+    "owner": "codex",
+    "url": "https://muse.ai/thread/REPLACE-codex-02"
+  },
+  {
+    "lane": "02",
+    "name": "张三丰",
+    "owner": "agy",
+    "url": "https://muse.ai/thread/REPLACE-agy-02"
+  },
+  {
+    "lane": "03",
+    "name": "王翠花",
+    "owner": "codex",
+    "url": "https://muse.ai/thread/REPLACE-codex-03"
+  },
+  {
+    "lane": "03",
+    "name": "王翠花",
+    "owner": "agy",
+    "url": "https://muse.ai/thread/REPLACE-agy-03"
+  },
+  {
+    "lane": "04",
+    "name": "比尔",
+    "owner": "codex",
+    "url": "https://muse.ai/thread/REPLACE-codex-04"
+  },
+  {
+    "lane": "04",
+    "name": "比尔",
+    "owner": "agy",
+    "url": "https://muse.ai/thread/REPLACE-agy-04"
+  }
+]
